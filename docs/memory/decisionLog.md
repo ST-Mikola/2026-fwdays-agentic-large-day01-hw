@@ -114,3 +114,8 @@
 - Add a new decision entry when a code change introduces a durable architecture, product-flow, or operational policy change.
 - Update an existing entry when the implementation still follows the same decision but the reasoning or consequences have shifted.
 - Replace inferred entries with links to formal ADRs if the repository adopts ADRs later.
+
+## Details
+
+For detailed architecture → see [architecture.md](../technical/architecture.md)  
+For domain glossary → see [domain-glossary.md](../product/domain-glossary.md)

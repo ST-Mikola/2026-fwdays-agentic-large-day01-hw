@@ -133,3 +133,8 @@
 - Build-time env is injected as `import.meta.env` for dev/prod modes.
 - `@excalidraw/excalidraw` exports are environment-aware (development/production entry mapping).
 - Docker build compiles app assets, then serves static output via Nginx runtime image.
+
+## Details
+
+For detailed architecture → see [architecture.md](../technical/architecture.md)  
+For domain glossary → see [domain-glossary.md](../product/domain-glossary.md)

@@ -103,3 +103,8 @@
 - Frequent analytics events track load/share/export/collab interactions.
 - Community entry points are embedded (GitHub, Discord, X, YouTube).
 - Excalidraw+ upsell appears in menu, welcome screen, top banner, sidebar promos, and command palette.
+
+## Details
+
+For detailed architecture → see [architecture.md](../technical/architecture.md)  
+For domain glossary → see [domain-glossary.md](../product/domain-glossary.md)

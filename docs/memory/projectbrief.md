@@ -47,3 +47,8 @@
 - Reliable build and publish-ready outputs for `packages/*`.
 - Working integration flows in `examples/*`.
 - Working collaboration and persistence flows (socket + Firebase).
+
+## Details
+
+For detailed architecture → see [architecture.md](../technical/architecture.md)  
+For domain glossary → see [domain-glossary.md](../product/domain-glossary.md)

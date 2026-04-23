@@ -17,6 +17,7 @@
 - `projectbrief.md` created and aligned with workspace/package structure.
 - `techContext.md` created with pinned versions, runtime assumptions, and script commands.
 - `systemPatterns.md` created with architecture and implementation patterns (state, sync, persistence, build).
+- `docs/technical/architecture.md` created and validated against current source code.
 - `productContext.md` created with UX goals and key user scenarios.
 - `progress.md` created to track Memory Bank completion state and update triggers.
 - `decisionLog.md` created to capture durable architectural and product-flow decisions inferred from the codebase.
@@ -34,8 +35,7 @@
 
 ## What Is Not Yet Covered
 
-- `docs/technical/architecture.md` is not present yet.
-- `docs/product/domain-glossary.md` is not present yet.
+- `docs/product/domain-glossary.md` is present.
 - `docs/product/PRD.md` is not present yet.
 
 ## Active Hotspots In Code
@@ -59,3 +59,8 @@
 - The file reflects actual repository state on April 23, 2026.
 - Focus areas map to concrete source files and match existing Memory Bank docs.
 - No contradictory statements across `projectbrief.md`, `techContext.md`, `systemPatterns.md`, `productContext.md`, and `activeContext.md`.
+
+## Details
+
+For detailed architecture → see [architecture.md](../technical/architecture.md)  
+For domain glossary → see [domain-glossary.md](../product/domain-glossary.md)

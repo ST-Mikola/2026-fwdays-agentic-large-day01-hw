@@ -9,6 +9,7 @@
 
 - Goal: create a verified Memory Bank in `docs/memory/`.
 - Required core docs goal: completed (`projectbrief.md`, `techContext.md`, `systemPatterns.md`).
+- Technical architecture doc goal: completed (`docs/technical/architecture.md`).
 - Extended product context goal: completed (`productContext.md`).
 - Active working context goal: completed (`activeContext.md`).
 - Progress tracking artifact goal: completed (`progress.md`).
@@ -19,6 +20,7 @@
 - Created `docs/memory/projectbrief.md` and aligned it with source-verified repository purpose and scope.
 - Created `docs/memory/techContext.md` with stack, versions, runtime assumptions, and executable commands.
 - Created `docs/memory/systemPatterns.md` with architecture and implementation patterns.
+- Validated and refined `docs/technical/architecture.md` so it stays within the required size range and remains grounded in source code.
 - Created `docs/memory/productContext.md` with UX goals and key user scenarios.
 - Created `docs/memory/activeContext.md` with current focus, hotspots, and near-term priorities.
 - Created `docs/memory/progress.md` to track Memory Bank completion state and maintenance triggers.
@@ -43,8 +45,6 @@
 
 ## Work Still Open
 
-- `docs/technical/architecture.md` has not been created yet.
-- `docs/product/domain-glossary.md` has not been created yet.
 - `docs/product/PRD.md` has not been created yet.
 
 ## Remaining Work
@@ -65,3 +65,8 @@
 - Changes to persistence format, storage keys, or restore/sync behavior.
 - Changes to build/runtime tooling (Node/Yarn/Vite/test scripts).
 - Changes to primary UX surfaces (menu, welcome, share, command palette, sidebar).
+
+## Details
+
+For detailed architecture → see [architecture.md](../technical/architecture.md)  
+For domain glossary → see [domain-glossary.md](../product/domain-glossary.md)

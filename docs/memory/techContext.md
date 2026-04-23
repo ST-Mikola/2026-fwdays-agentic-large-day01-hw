@@ -100,3 +100,8 @@
 - App reads Firebase config from `import.meta.env.VITE_APP_FIREBASE_CONFIG`.
 - Environment templates exist: `.env.development`, `.env.production`.
 - Build scripts inject Vite flags such as `VITE_APP_DISABLE_SENTRY` and `VITE_APP_ENABLE_TRACKING`.
+
+## Details
+
+For detailed architecture → see [architecture.md](../technical/architecture.md)  
+For domain glossary → see [domain-glossary.md](../product/domain-glossary.md)
