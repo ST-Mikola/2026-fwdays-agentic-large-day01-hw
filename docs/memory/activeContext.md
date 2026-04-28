@@ -36,7 +36,7 @@
 ## What Is Not Yet Covered
 
 - `docs/product/domain-glossary.md` is present.
-- `docs/product/PRD.md` is not present yet.
+- `docs/product/PRD.md` is present.
 
 ## Active Hotspots In Code
 

@@ -45,7 +45,7 @@
 
 ## Work Still Open
 
-- `docs/product/PRD.md` has not been created yet.
+- `docs/product/PRD.md` has been created.
 
 ## Remaining Work
 
