@@ -21,10 +21,12 @@
 - Created `docs/memory/techContext.md` with stack, versions, runtime assumptions, and executable commands.
 - Created `docs/memory/systemPatterns.md` with architecture and implementation patterns.
 - Validated and refined `docs/technical/architecture.md` so it stays within the required size range and remains grounded in source code.
+- Validated `docs/technical/undocumented-behaviors.md` as the canonical inventory of fragile implementation contracts.
 - Created `docs/memory/productContext.md` with UX goals and key user scenarios.
 - Created `docs/memory/activeContext.md` with current focus, hotspots, and near-term priorities.
 - Created `docs/memory/progress.md` to track Memory Bank completion state and maintenance triggers.
 - Created `docs/memory/decisionLog.md` to capture durable decisions and their consequences.
+- Added Memory Bank cross-links to Technical and Product docs, including `docs/product/PRD.md`.
 
 ## Validation Work Performed
 
@@ -46,10 +48,10 @@
 ## Work Still Open
 
 - `docs/product/PRD.md` has been created.
+- `decisionLog.md` now captures selected undocumented behavior gaps in addition to durable decisions.
 
 ## Remaining Work
 
-- Optional: add cross-links between Memory Bank files for faster navigation.
 - Optional: add a maintenance checklist for updating docs after major refactors.
 - Optional: add owner/review cadence metadata (for example weekly or release-based updates).
 
@@ -69,4 +71,6 @@
 ## Details
 
 For detailed architecture → see [architecture.md](../technical/architecture.md)  
+For undocumented runtime contracts → see [undocumented-behaviors.md](../technical/undocumented-behaviors.md)  
+For product requirements → see [PRD.md](../product/PRD.md)  
 For domain glossary → see [domain-glossary.md](../product/domain-glossary.md)

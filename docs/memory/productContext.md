@@ -107,4 +107,6 @@
 ## Details
 
 For detailed architecture → see [architecture.md](../technical/architecture.md)  
+For undocumented runtime contracts → see [undocumented-behaviors.md](../technical/undocumented-behaviors.md)  
+For product requirements → see [PRD.md](../product/PRD.md)  
 For domain glossary → see [domain-glossary.md](../product/domain-glossary.md)
